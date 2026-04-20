@@ -1,2 +1,7 @@
-# demo-cafe-sur
-Demo web para Cafe Sur — diseñada por eterlab.
+# Cafe Sur
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
